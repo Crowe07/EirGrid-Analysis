@@ -6,7 +6,7 @@ Analysis of Irish wind generation and system demand from EirGrid's public data, 
 
 ![Wind generation](wind-gen.png)
 
-Forecasts overshoot actual output by ~23% on average across the period (n = 2,853; rows with missing values excluded). The gap widens at high output: in the top quartile of actual generation the mean relative error is 29.5% and the median 30.2% (n = 713), indicating a consistent bias rather than a few outliers.
+Forecasts were about 23% higher than actual output on average across the period (n = 2,853, excluding rows with missing values). The difference was larger at higher output levels: in the top quartile of actual generation, the mean relative error was 29.5% and the median was 30.2% (n = 713). Because the mean and median are so similar, the result appears to reflect a consistent upward bias rather than a small number of extreme errors.
 
 ## Hourly system demand
 
